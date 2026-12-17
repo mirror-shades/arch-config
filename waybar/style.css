@@ -42,10 +42,6 @@ tooltip {
   color: #b4aeb2;
 }
 
-#power_profile,
-#weather,
-#moon,
-#wallpaper,
 #window,
 #clock,
 #battery,
@@ -63,7 +59,6 @@ tooltip {
   opacity: 0.7;
   padding: 0px 10px;
   margin-top: 10px;
-  border: 1px solid #2b2b2b;
 }
  
 #window {
@@ -97,7 +92,7 @@ window#waybar.empty #window {
 }
 
 #battery {
-  background-color: #11191c; /* Muted green */
+  background-color: #11191c;
   color: #b4aeb2;
   border: 2px solid #2b2b2b;
   margin-right: 10px;
@@ -105,13 +100,11 @@ window#waybar.empty #window {
 
 #battery.warning {
   color: #fab387;
-  border-color: #fab387;
   border: 2px solid #fab387;
 }
 
 #battery.critical {
   color: #ff6b6b;
-  border-color: #ff6b6b;
   border: 2px solid #ff6b6b;
 }
 
@@ -125,8 +118,4 @@ window#waybar.empty #window {
 
 #memory.high {
   color: #ff6b6b;
-}
-
-#power_profile {
-  color: #b4aeb2;
 }

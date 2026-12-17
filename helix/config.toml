@@ -4,7 +4,7 @@ theme = "mirror"
 mouse = true
 middle-click-paste = true
 scrolloff = 999
-shell = ["/sbin/bash", "-c"]
+shell = ["bash", "-c"]
 
 [editor.cursor-shape]
 insert = "bar"

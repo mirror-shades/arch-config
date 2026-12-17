@@ -1,9 +1,11 @@
-# Ignore all files by default
-*
+# Lives at ~/.config: ignore everything except the folders below
+/*
+!/.gitignore
+!/README.md
+!/hypr/
+!/waybar/
+!/ghostty/
+!/helix/
 
-# Except for the following files
-!.gitignore
-!hypr
-!waybar
-!ghostty
-!helix
+# per-machine, never shared (see bbh hosts/local.lua.example)
+/hypr/local.lua

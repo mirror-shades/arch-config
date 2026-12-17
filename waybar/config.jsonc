@@ -1,10 +1,9 @@
+// bbh waybar. Click: network -> connection editor (bin/netui), bluetooth -> blueman, volume -> pavucontrol.
+// Tray (right end): nm-applet = wifi network list, blueman-applet = quick bluetooth menu.
 {
   "layer": "top",
   "position": "top",
-  "mod": "dock",
   "exclusive": true,
-  "passthrough": false,
-  "gtk-layer-shell": true,
   "height": 50,
   "modules-left": [
     "hyprland/workspaces",
@@ -21,7 +20,8 @@
     "battery",
     "backlight",
     "wireplumber",
-    "wireplumber#microphone"
+    "wireplumber#microphone",
+    "tray"
   ],
   "hyprland/window": {
     "format": "{title}",
@@ -33,12 +33,8 @@
     "format": "{name}",
     "on-click": "activate",
     "sort-by-number": true,
-    "persistent_workspaces": {
-      "1": [],
-      "2": [],
-      "3": [],
-      "4": [],
-      "5": []
+    "persistent-workspaces": {
+      "*": 5
     }
   },
   "cpu": {
@@ -76,7 +72,6 @@
     }
   },
   "backlight": {
-    "device": "intel_backlight",
     "format": "{icon} {percent}%",
     "format-icons": [
       "󰃞",
@@ -147,7 +142,8 @@
     "format-disabled": "󰤫 ",
     "tooltip-format-wifi": "{essid} ({signalStrength}%)",
     "tooltip-format-ethernet": "{ifname}: {ipaddr}/{cidr}",
-    "tooltip-format-disconnected": ""
+    "tooltip-format-disconnected": "disconnected (click to connect)",
+    "on-click": "~/.local/bin/netui"
   },
   "bluetooth": {
     "format": "󰂯 {status}",
